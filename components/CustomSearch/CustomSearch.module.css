@@ -1,0 +1,15 @@
+.customSearch input {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  color: #24211d;
+  background: #fbfaf8;
+  border: 1px solid #ddd4c8;
+  border-radius: 6px;
+  outline: none;
+}
+
+.customSearch input:focus {
+  border-color: #7a5c39;
+  box-shadow: 0 0 0 3px rgba(122, 92, 57, 0.14);
+}

@@ -1,0 +1,32 @@
+.popularRecipes {
+  align-self: start;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e4ded5;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.popularRecipes h1 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.popularRecipes ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popularRecipes li {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee7dd;
+  color: #4f463d;
+  line-height: 1.35;
+}
+
+.popularRecipes li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}

@@ -1,0 +1,53 @@
+.customSelector {
+  position: relative;
+  min-width: 0;
+}
+
+.customSelector > div {
+  min-height: 42px;
+  padding: 10px 34px 10px 12px;
+  background: #fbfaf8;
+  border: 1px solid #ddd4c8;
+  border-radius: 6px;
+  color: #4f463d;
+  cursor: pointer;
+}
+
+.customSelector > div::after {
+  position: absolute;
+  top: 17px;
+  right: 12px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #7a5c39;
+  border-bottom: 2px solid #7a5c39;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.customSelector ul {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  max-height: 230px;
+  overflow-y: auto;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #ddd4c8;
+  border-radius: 8px;
+  box-shadow: 0 16px 32px rgba(61, 48, 33, 0.12);
+}
+
+.customSelector li {
+  padding: 9px 10px;
+  border-radius: 5px;
+  color: #4f463d;
+  cursor: pointer;
+}
+
+.customSelector li:hover {
+  background: #f1ebe3;
+  color: #24211d;
+}

@@ -1,0 +1,44 @@
+.categoryFilter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-self: start;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e4ded5;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.categoryFilter button {
+  width: 100%;
+  padding: 10px 12px;
+  color: #ffffff;
+  background: #7a5c39;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.categoryFilter ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 430px;
+  overflow: auto;
+}
+
+.categoryFilter a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #4f463d;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.categoryFilter a:hover {
+  color: #24211d;
+  background: #f1ebe3;
+}

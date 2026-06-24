@@ -1,0 +1,30 @@
+.filterForm {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr)) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e4ded5;
+  border-radius: 8px;
+}
+
+.filterForm button {
+  min-height: 42px;
+  padding: 0 14px;
+  color: #7a3c2d;
+  background: #fff4ee;
+  border: 1px solid #e8cbbf;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.filterForm button:hover {
+  background: #ffeae0;
+}
+
+@media (max-width: 760px) {
+  .filterForm {
+    grid-template-columns: 1fr;
+  }
+}
