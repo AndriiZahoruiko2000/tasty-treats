@@ -43,6 +43,28 @@
   background: #f1ebe3;
 }
 
+.cartLinkItem {
+  position: relative;
+}
+
+.cartBadge {
+  position: absolute;
+  top: -6px;
+  right: -5px;
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  background: #b93d32;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+}
+
 @media (max-width: 520px) {
   .nav {
     width: min(100% - 24px, 1180px);

@@ -3,8 +3,13 @@ import { useFavoriteStore } from "@/store/favorites-store";
 import css from "./FavoritesList.module.css";
 import RecipeItem from "../RecipeItem/RecipeItem";
 
-const FavoritesList = () => {
+interface FavoritesListProps {
+  categoryId: string;
+}
+
+const FavoritesList = ({ categoryId }: FavoritesListProps) => {
   const favorites = useFavoriteStore((s) => s.favorites);
+  const filtered = favorites.filter((item) => item.category === categoryId);
 
   if (favorites.length === 0) {
     return (
@@ -17,7 +22,7 @@ const FavoritesList = () => {
 
   return (
     <ul className={css["favoritesList"]}>
-      {favorites.map((item) => {
+      {filtered.map((item) => {
         return <RecipeItem recipe={item} key={item._id} />;
       })}
     </ul>

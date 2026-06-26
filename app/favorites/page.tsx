@@ -1,4 +1,4 @@
-import FavoritesList from "@/components/FavoritesList/FavoritesList";
+import FavoritePageClient from "@/components/FavoritePageClient/FavoritePageClient";
 import css from "./page.module.css";
 
 const Page = () => {
@@ -8,7 +8,7 @@ const Page = () => {
         <h1>Favorites</h1>
         <p>Your saved recipes are collected here.</p>
       </div>
-      <FavoritesList />
+      <FavoritePageClient />
     </div>
   );
 };
